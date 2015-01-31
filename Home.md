@@ -4,7 +4,7 @@ mbed Taiwan 的提供一些主題演講，對這些主題有興趣的機關、�
 
 
 ### 1. IoT 工作坊：當 IoT 遇上 URL
-講題：
+大綱：
 * IoT Roadmap
 * Advanced Sensor Fusion
 * Physical Web
@@ -15,7 +15,8 @@ mbed Taiwan 的提供一些主題演講，對這些主題有興趣的機關、�
 * Mokoversity / Jollen
 
 ### 2. Maker 工作坊(1/1)：ARM mbed  物聯網起步走
-講題：
+
+大綱：
 * (TBD)
 
 時間：60 分鐘
@@ -24,7 +25,8 @@ mbed Taiwan 的提供一些主題演講，對這些主題有興趣的機關、�
 * Mokoversity / Julie
 
 ### 3. Maker 工作坊(2/2)：ARM mbed  好好玩
-講題：
+
+大綱：
 * (TBD)
 
 時間：60 分鐘
