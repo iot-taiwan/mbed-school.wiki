@@ -8,20 +8,26 @@ mbed Taiwan 的提供一些主題演講，對這些主題有興趣的機關、�
 * IoT Roadmap
 * Advanced Sensor Fusion
 * Physical Web
+
 時間：60 分鐘
+
 講者：
 * Mokoversity / Jollen
 
 ## Maker 工作坊(1/1)：ARM mbed  物聯網起步走
 講題：
 * (TBD)
+
 時間：60 分鐘
+
 講者：
 * Mokoversity / Julie
 
 ## Maker 工作坊(2/2)：ARM mbed  好好玩
 講題：
 * (TBD)
+
 時間：60 分鐘
+
 講者：
 * Mokoversity / James
